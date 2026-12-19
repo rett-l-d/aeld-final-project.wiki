@@ -14,15 +14,15 @@ The runtime will host a Webpage to display the reading value.
 Plan to use Buildroot because of familiarity
 
 # Hardware Platform
-I plan to use a an OrangePi board and its I2C interface.
+I plan to use a an OrangePi board and its I2C interface. An ADS1115 ADC will be used to convert the Analog to Digital signal.
 
 
 
 # Open Source Projects Used
-None
+[Buildroot] (https://buildroot.org/) to build the OrangePi image.
 
 # Previously Discussed Content
-Plan to use aesdchar partially as a starting point implementing an additional I2C interface.
+Plan to use aesdchar partially as a starting point implementing an additional layer for the I2C interface.
 
 # New Content
 NA
