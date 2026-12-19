@@ -14,6 +14,6 @@
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign: | L. Rettore              | [Select Hardware Board](https://github.com/rett-l-d/final-project-assignment-rett-l-d/issues/2) |
-| Sprint 1     | :heavy_plus_sign:      | L. Rettore              | [Research packages to implement](https://github.com/rett-l-d/final-project-assignment-rett-l-d/issues/3) |
-| Sprint 1     | :heavy_plus_sign:                | L. Rettore               | [Create Readme file](https://github.com/rett-l-d/final-project-assignment-rett-l-d/issues/4) |
+| Sprint 1     | :heavy_plus_sign: | L. Rettore              | [Select Hardware Board](https://github.com/rett-l-d/aeld-final-project/issues/1) |
+| Sprint 1     | :heavy_plus_sign:      | L. Rettore              | [Research packages to implement](https://github.com/rett-l-d/aeld-final-project/issues/3) |
+| Sprint 1     | :heavy_plus_sign:                | L. Rettore               | [Create Readme file](https://github.com/rett-l-d/aeld-final-project/issues/2) |
