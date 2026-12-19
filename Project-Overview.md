@@ -2,11 +2,14 @@
 
 # Overview
 
-I wrote a Char I2C driver to read data from an ADC ADS1115. The ADS board was source from Adafruit.
+- I wrote a Char I2C driver to read data from an ADC ADS1115. The ADS board was source from Adafruit.
 
-After my image is deployed to the board I will instal an industrial runtime to run tasks in a deterministic fashion. The runtime application will open the chardriver and read the ADC value.
+- After the image is deployed to the board I will instal an industrial runtime to run tasks in a deterministic fashion. The runtime application will open the chardriver and read the ADC value.
 
-The runtime will host a Webpage to display the reading value.
+- The runtime will host a Webpage to display the reading value.
+
+- My motivation is simply to learn more about the Linux eco-system at the hardware level, interfacing with peripherals to acquire real world signals.
+
 
 ![Block Diagram](block_diagram.png)
 
