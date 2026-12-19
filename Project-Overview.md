@@ -34,9 +34,9 @@ NA
 
 # Source Code Organization
 
-Buildroot or Yocto Repository will be hosted at [Repo](https://github.com/rett-l-d/aeld-final-project)
+Buildroot [Repo](https://github.com/rett-l-d/aeld-final-project)
 
-ApplicationX code will be hosted in in a repository at [Repo](https://github.com/rett-l-d/aeld-final-project)
+Application code will be hosted at [Repo](https://github.com/rett-l-d/aeld-final-project)
 
 
 # Group Overview
