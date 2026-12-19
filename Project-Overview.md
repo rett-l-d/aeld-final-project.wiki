@@ -26,7 +26,7 @@ Plan to use aesdchar partially as a starting point implementing an additional la
 
 # New Content
 - I2C access
-- Implementation of a determinitic industrial application running on a runtime developed by Codesys for industrial/RT systems [Codesys](codesys.com)
+- Implementation of a determinitic industrial application running on a runtime developed by Codesys for industrial/RT systems [Codesys](https://www.codesys.com)
 
 
 
