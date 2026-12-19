@@ -25,7 +25,8 @@ I plan to use a an OrangePi board and its I2C interface. An ADS1115 ADC will be 
 Plan to use aesdchar partially as a starting point implementing an additional layer for the I2C interface.
 
 # New Content
-NA
+- I2C access
+- Implementation of a determinitic industrial application runnin on a runtime developed by Codesys for industrial/RT systems [Codesys](codesys.com)
 
 
 
